@@ -5,7 +5,7 @@ description = "A multi-agent system using CrewAI to generate Seinfeld episode sc
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "crewai[tools]>=1.15.41",
+    "crewai[tools]>=1.15.45",
     "litellm>=1.110.0",
     "langchain-openai>=1.8.1,<2",
     "python-dotenv>=1.2.4",
